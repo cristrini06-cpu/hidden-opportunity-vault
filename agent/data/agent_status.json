@@ -1,12 +1,12 @@
 {
   "format": "HOV-STATUS-1",
-  "state": "complete",
-  "updated_at": "2026-12-20T15:21:25+00:00",
-  "started_at": "2026-12-20T15:18:38+00:00",
+  "state": "running",
+  "updated_at": "2026-12-21T19:11:23+00:00",
+  "started_at": "2026-12-21T19:11:23+00:00",
   "finished_at": "2026-12-20T15:21:25+00:00",
   "last_run_at": "2026-12-20T15:18:47+00:00",
   "sources_scanned": 56,
   "sources_configured": 72,
   "errors": 19,
-  "message": "Scan completed; candidates require verification."
+  "message": "Scheduled scan started; waiting for results."
 }
