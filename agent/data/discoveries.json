@@ -1,8 +1,8 @@
 {
   "format": "HOV-AGENT-1",
   "filter_version": "2026-10-v5-consumer-research-verified-source-paths",
-  "generated_at": "2026-12-21T19:11:32+00:00",
-  "sources_scanned": 54,
+  "generated_at": "2026-12-22T16:57:02+00:00",
+  "sources_scanned": 55,
   "sources_configured": 72,
   "sources_limited": 2,
   "source_warnings": [
@@ -16,7 +16,7 @@
       "mode": "rss",
       "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Official feed parsed; candidates are unverified",
       "final_url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml"
     },
@@ -26,7 +26,7 @@
       "mode": "rss",
       "url": "https://www.nasa.gov/feed/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Official feed parsed; candidates are unverified",
       "final_url": "https://www.nasa.gov/feed/"
     },
@@ -36,7 +36,7 @@
       "mode": "watch",
       "url": "https://www.cotyinstitute.com/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.cotyinstitute.com/"
     },
@@ -46,7 +46,7 @@
       "mode": "watch",
       "url": "https://www.bootsvolunteers.com/what-we-do",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.bootsvolunteers.com/what-we-do"
     },
@@ -56,7 +56,7 @@
       "mode": "watch",
       "url": "https://producttesting.adidas.com/",
       "status": "limited",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Interactive page: link reachable, but active offers cannot be extracted by this static scanner",
       "final_url": "https://producttesting.adidas.com/"
     },
@@ -66,7 +66,7 @@
       "mode": "watch",
       "url": "https://sgsclinicalstudies.com/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://sgsclinicalstudies.com/"
     },
@@ -76,7 +76,7 @@
       "mode": "watch",
       "url": "https://www.crcresearch.com/en/participate",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.crcresearch.com/en/participate"
     },
@@ -86,7 +86,7 @@
       "mode": "watch",
       "url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/research-panel.page",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/research-panel.page"
     },
@@ -96,7 +96,7 @@
       "mode": "watch",
       "url": "https://userresearch.google.com/edu/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://userresearch.google.com/edu/"
     },
@@ -106,7 +106,7 @@
       "mode": "watch",
       "url": "https://www.ea.com/en-ca/playtesting",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.ea.com/playtesting"
     },
@@ -116,7 +116,7 @@
       "mode": "watch",
       "url": "https://www.playstation.com/en-ca/beta-program-at-playstation/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.playstation.com/en-ca/beta-program-at-playstation/"
     },
@@ -126,7 +126,7 @@
       "mode": "watch",
       "url": "https://1iota.com/",
       "status": "limited",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Interactive page: link reachable, but active offers cannot be extracted by this static scanner",
       "final_url": "https://1iota.com/"
     },
@@ -136,7 +136,7 @@
       "mode": "watch",
       "url": "https://tpl.ca/using-the-library/services/map/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://tpl.ca/using-the-library/services/map/"
     },
@@ -146,7 +146,7 @@
       "mode": "watch",
       "url": "https://tpl.ca/using-the-library/services/borrow-a-musical-instrument/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://tpl.ca/using-the-library/services/borrow-a-musical-instrument/"
     },
@@ -156,7 +156,7 @@
       "mode": "watch",
       "url": "https://montreal.ca/en/services/borrow-pass-library-to-visit-museums",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://montreal.ca/en/services/borrow-pass-library-to-visit-museums"
     },
@@ -165,9 +165,10 @@
       "name": "Canoo Parks Canada Access",
       "mode": "watch",
       "url": "https://parks.canada.ca/voyage-travel/admission/cultur",
-      "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
-      "detail": "<urlopen error timed out>"
+      "status": "ok",
+      "checked_at": "2026-12-22T16:57:02+00:00",
+      "detail": "Content monitored; changes are not verified offers",
+      "final_url": "https://parks.canada.ca/voyage-travel/admission/cultur"
     },
     {
       "id": "watch_hov034",
@@ -175,7 +176,7 @@
       "mode": "watch",
       "url": "https://www.changiairport.com/en/experience/tours/free-singapore-tour.html",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.changiairport.com/en/experience/tours/free-singapore-tour.html"
     },
@@ -185,7 +186,7 @@
       "mode": "watch",
       "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
     },
@@ -195,7 +196,7 @@
       "mode": "watch",
       "url": "https://www.usa.gov/unclaimed-money",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.usa.gov/unclaimed-money"
     },
@@ -205,7 +206,7 @@
       "mode": "watch",
       "url": "https://www.alberta.ca/unclaimed-property",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.alberta.ca/unclaimed-property"
     },
@@ -214,9 +215,9 @@
       "name": "Brazil Valores a Receber",
       "mode": "watch",
       "url": "https://www.bcb.gov.br/meubc/faqs/p/como-consultar-valores-de-pessoas-fisicas-e-juridicas",
-      "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
-      "detail": "Content monitored; changes are not verified offers",
+      "status": "failed",
+      "checked_at": "2026-12-22T16:57:02+00:00",
+      "detail": "Page returned insufficient text; may require JavaScript or login",
       "final_url": "https://www.bcb.gov.br/meubc/faqs/p/como-consultar-valores-de-pessoas-fisicas-e-juridicas"
     },
     {
@@ -225,7 +226,7 @@
       "mode": "watch",
       "url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/revamped-e-dividend-mandate-management-system-portal/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/revamped-e-dividend-mandate-management-system-portal/"
     },
@@ -235,7 +236,7 @@
       "mode": "watch",
       "url": "https://www.ftc.gov/enforcement/refunds",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.ftc.gov/enforcement/refunds"
     },
@@ -245,7 +246,7 @@
       "mode": "watch",
       "url": "https://www.apple.com/ca/recycling/",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Page returned insufficient text; may require JavaScript or login",
       "final_url": "https://www.apple.com/ca/recycling/"
     },
@@ -255,7 +256,7 @@
       "mode": "watch",
       "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-techleap-prize-orbital-clarity-challenge/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-techleap-prize-orbital-clarity-challenge/"
     },
@@ -265,7 +266,7 @@
       "mode": "watch",
       "url": "https://fellowships.si.edu/SARF",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -274,7 +275,7 @@
       "mode": "watch",
       "url": "https://aws.amazon.com/startups/credits",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://aws.amazon.com/startups/credits/"
     },
@@ -284,7 +285,7 @@
       "mode": "watch",
       "url": "https://www.ontario.ca/page/business/start/get-funding-or-more-help",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.ontario.ca/page/business/start/get-funding-or-more-help"
     },
@@ -294,7 +295,7 @@
       "mode": "watch",
       "url": "https://www.brampton.ca/EN/Business/BEC/Pages/GrantsFunding.aspx",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.brampton.ca/EN/Business/BEC/Pages/GrantsFunding.aspx"
     },
@@ -304,7 +305,7 @@
       "mode": "watch",
       "url": "https://treatx.bio/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://treatx.bio/"
     },
@@ -314,7 +315,7 @@
       "mode": "watch",
       "url": "https://www.trybers.com/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Named actionable opportunities checked; 4 currently listed (not yet verified by editor)",
       "final_url": "https://www.trybers.com/"
     },
@@ -324,7 +325,7 @@
       "mode": "watch",
       "url": "https://www.library.nashville.org/services/library-things",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -333,7 +334,7 @@
       "mode": "watch",
       "url": "https://www.nps.gov/articles/000/250-for-250.htm",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "The read operation timed out"
     },
     {
@@ -342,7 +343,7 @@
       "mode": "watch",
       "url": "https://www.turkishairlines.com/en-ca/flights/stopover/",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "The read operation timed out"
     },
     {
@@ -351,7 +352,7 @@
       "mode": "watch",
       "url": "https://www.etihad.com/en-us/abu-dhabi/stopover",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "The read operation timed out"
     },
     {
@@ -360,7 +361,7 @@
       "mode": "watch",
       "url": "https://www.qatarairways.com/en/help/transit-accommodation-v4.html",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -369,7 +370,7 @@
       "mode": "watch",
       "url": "https://www.changiairport.com/en/experience/transit/transit-dapat-lebih.html",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 404 (missing or moved page)"
     },
     {
@@ -378,7 +379,7 @@
       "mode": "watch",
       "url": "https://promo.united.com/statusmatch/?env=prd&pid=SM2026",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "The read operation timed out"
     },
     {
@@ -387,7 +388,7 @@
       "mode": "watch",
       "url": "https://www.unclaimedproperties.bankofcanada.ca/app/claim-search",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Page returned insufficient text; may require JavaScript or login",
       "final_url": "https://www.unclaimedproperties.bankofcanada.ca/app/claim-search"
     },
@@ -397,7 +398,7 @@
       "mode": "watch",
       "url": "https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -406,7 +407,7 @@
       "mode": "watch",
       "url": "https://moneysmart.gov.au/find-unclaimed-money",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -414,10 +415,9 @@
       "name": "South Africa Unclaimed Benefits",
       "mode": "watch",
       "url": "https://www.fsca.co.za/Unclaimed-Benefits-Search/",
-      "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
-      "detail": "Content monitored; changes are not verified offers",
-      "final_url": "https://www.fsca.co.za/Unclaimed-Benefits-Search/"
+      "status": "failed",
+      "checked_at": "2026-12-22T16:57:02+00:00",
+      "detail": "The read operation timed out"
     },
     {
       "id": "watch_hov046",
@@ -425,7 +425,7 @@
       "mode": "watch",
       "url": "https://udgam.rbi.org.in/unclaimed-deposits/#/login",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "<urlopen error timed out>"
     },
     {
@@ -434,7 +434,7 @@
       "mode": "watch",
       "url": "https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.gov.uk/government/statistical-data-sets/unclaimed-estates-list"
     },
@@ -444,7 +444,7 @@
       "mode": "watch",
       "url": "https://www.durp.themlc.com/artist-lookup",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.durp.themlc.com/artist-lookup"
     },
@@ -454,7 +454,7 @@
       "mode": "watch",
       "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation-need-know",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -463,7 +463,7 @@
       "mode": "watch",
       "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut"
     },
@@ -473,7 +473,7 @@
       "mode": "watch",
       "url": "https://software.nasa.gov/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://software.nasa.gov/"
     },
@@ -483,7 +483,7 @@
       "mode": "watch",
       "url": "https://technology.nasa.gov/license",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://technology.nasa.gov/license"
     },
@@ -493,7 +493,7 @@
       "mode": "watch",
       "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-orbit-challenge-2027/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-orbit-challenge-2027/"
     },
@@ -503,7 +503,7 @@
       "mode": "watch",
       "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.esa.int/articles/the-open-space-innovation-platform-osip"
     },
@@ -512,9 +512,9 @@
       "name": "InnoCentive Open Challenges",
       "mode": "watch",
       "url": "https://www.innocentive.com/challenges/",
-      "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
-      "detail": "Page returned insufficient text; may require JavaScript or login",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:57:02+00:00",
+      "detail": "Named actionable opportunities checked; 5 currently listed (not yet verified by editor)",
       "final_url": "https://www.innocentive.com/challenges/"
     },
     {
@@ -523,7 +523,7 @@
       "mode": "watch",
       "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility"
     },
@@ -533,7 +533,7 @@
       "mode": "watch",
       "url": "https://bramptonartsorg.ca/opportunities/open-calls/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Named actionable opportunities checked; 0 currently listed (not yet verified by editor)",
       "final_url": "https://bramptonartsorg.ca/opportunities/open-calls/"
     },
@@ -543,7 +543,7 @@
       "mode": "watch",
       "url": "https://www.ontario.ca/page/available-funding-opportunities-ontario-government",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.ontario.ca/page/available-funding-opportunities-ontario-government"
     },
@@ -553,7 +553,7 @@
       "mode": "watch",
       "url": "https://innovation.canada.ca/",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
@@ -562,7 +562,7 @@
       "mode": "watch",
       "url": "https://www.skillsbuild.org/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.skillsbuild.org/"
     },
@@ -572,7 +572,7 @@
       "mode": "watch",
       "url": "https://www.microsoft.com/en-ca/microsoft-learn",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.microsoft.com/en-ca/microsoft-learn"
     },
@@ -582,7 +582,7 @@
       "mode": "watch",
       "url": "https://www.yes.on.ca/yesnetdigital/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.yes.on.ca/yesnetdigital/"
     },
@@ -592,7 +592,7 @@
       "mode": "watch",
       "url": "https://www.saveonenergy.ca/For-Your-Home",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.saveonenergy.ca/For-Your-Home"
     },
@@ -602,7 +602,7 @@
       "mode": "watch",
       "url": "https://youth.europa.eu/discovereu_en",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://youth.europa.eu/discovereu_en"
     },
@@ -612,7 +612,7 @@
       "mode": "watch",
       "url": "https://www.purina.co.uk/your-purina",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.purina.co.uk/your-purina"
     },
@@ -622,7 +622,7 @@
       "mode": "watch",
       "url": "https://vista-pets.com/en",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://vista-pets.com/en"
     },
@@ -632,7 +632,7 @@
       "mode": "watch",
       "url": "https://www.petsafe.com/about-us/joinpanel",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 404 (missing or moved page)"
     },
     {
@@ -640,9 +640,10 @@
       "name": "Animora Pet Tester Program",
       "mode": "watch",
       "url": "https://animora.ca/en/animora-tester-program/",
-      "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
-      "detail": "HTTP 415 (upstream error)"
+      "status": "ok",
+      "checked_at": "2026-12-22T16:57:02+00:00",
+      "detail": "Content monitored; changes are not verified offers",
+      "final_url": "https://animora.ca/en/animora-tester-program-dogs-cats/"
     },
     {
       "id": "watch_hov085",
@@ -650,7 +651,7 @@
       "mode": "watch",
       "url": "https://shanzinaturals.co.uk/pages/shanzi-naturals-product-testers-apply-to-test-natural-pet-products",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 401 (access restricted; do not bypass)"
     },
     {
@@ -659,7 +660,7 @@
       "mode": "watch",
       "url": "https://petfood.symrise.com/what-we-offer/palatability-measurement-with-panelis/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://petfood.symrise.com/what-we-offer/palatability-measurement-with-panelis/"
     },
@@ -669,7 +670,7 @@
       "mode": "watch",
       "url": "https://www.tesco.com/help/pages/clubcard-faqs/clubcard-reward-partners/using-clubcard-vouchers-with-reward-partners",
       "status": "failed",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "HTTP 403 (access restricted; do not bypass)"
     },
     {
@@ -678,7 +679,7 @@
       "mode": "watch",
       "url": "https://www.lidl.co.uk/c/lidl-plus-points/s10093518",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.lidl.co.uk/c/lidl-plus-points/s10093518"
     },
@@ -688,7 +689,7 @@
       "mode": "watch",
       "url": "https://onepass.com.au/benefits",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://onepass.com.au/benefits"
     },
@@ -698,7 +699,7 @@
       "mode": "watch",
       "url": "https://www.grab.com/inside-grab/stories/grabrewards-grabcoins-earn-savings-redeem/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
+      "checked_at": "2026-12-22T16:57:02+00:00",
       "detail": "Content monitored; changes are not verified offers",
       "final_url": "https://www.grab.com/inside-grab/stories/grabrewards-grabcoins-earn-savings-redeem/"
     },
@@ -708,16 +709,16 @@
       "mode": "watch",
       "url": "https://www.takepartinresearch.com/",
       "status": "ok",
-      "checked_at": "2026-12-21T19:11:32+00:00",
-      "detail": "Named actionable opportunities checked; 4 currently listed (not yet verified by editor)",
+      "checked_at": "2026-12-22T16:57:02+00:00",
+      "detail": "Named actionable opportunities checked; 3 currently listed (not yet verified by editor)",
       "final_url": "https://www.takepartinresearch.com/"
     }
   ],
   "new_candidates": 0,
-  "consumer_candidates": 8,
-  "specialist_candidates": 6,
+  "consumer_candidates": 7,
+  "specialist_candidates": 5,
   "failures": [
-    "Canoo Parks Canada Access: <urlopen error timed out>",
+    "Brazil Valores a Receber: Page returned insufficient text; may require JavaScript or login",
     "Apple Trade In and Recycling: Page returned insufficient text; may require JavaScript or login",
     "Smithsonian Artist Research Fellowships: HTTP 403 (access restricted; do not bypass)",
     "Nashville Library of Things: HTTP 403 (access restricted; do not bypass)",
@@ -730,107 +731,16 @@
     "Bank of Canada Unclaimed Balances: Page returned insufficient text; may require JavaScript or login",
     "U.S. NAIC Insurance Locator: HTTP 403 (access restricted; do not bypass)",
     "Australia Unclaimed Money Search: HTTP 403 (access restricted; do not bypass)",
+    "South Africa Unclaimed Benefits: The read operation timed out",
     "India RBI UDGAM: <urlopen error timed out>",
     "UK Broadband Auto Compensation: HTTP 403 (access restricted; do not bypass)",
-    "InnoCentive Open Challenges: Page returned insufficient text; may require JavaScript or login",
     "Innovation Canada Business Benefits: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
     "PetSafe Product Testing Panel: HTTP 404 (missing or moved page)",
-    "Animora Pet Tester Program: HTTP 415 (upstream error)",
     "Shanzi Naturals Pet Testers: HTTP 401 (access restricted; do not bypass)",
     "Tesco Clubcard — 2× Reward Partner Value: HTTP 403 (access restricted; do not bypass)"
   ],
   "source_changes": 9,
   "page_changes": [
-    {
-      "id": "changed_61c74fdbb025cbc25951",
-      "title": "Page change: Lidl Plus — Redeem Points for Free Items or Coupons",
-      "url": "https://www.lidl.co.uk/c/lidl-plus-points/s10093518",
-      "source": "Lidl Plus — Redeem Points for Free Items or Coupons",
-      "country": "United Kingdom",
-      "kind": "page_changed",
-      "found_at": "2026-12-04",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_66c4b2607e1e41f781ae",
-      "title": "Page change: Take Part Current Paid Research",
-      "url": "https://www.takepartinresearch.com/",
-      "source": "Take Part Current Paid Research",
-      "country": "United States",
-      "kind": "page_changed",
-      "found_at": "2026-12-04",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_53e8760aeb1906b6b85b",
-      "title": "Page change: SGS Clinical Studies",
-      "url": "https://sgsclinicalstudies.com/",
-      "source": "SGS Clinical Studies",
-      "country": "Worldwide",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_58990a74ae5a1b27d111",
-      "title": "Page change: Toronto Public Library Cultural Pass",
-      "url": "https://tpl.ca/using-the-library/services/map/",
-      "source": "Toronto Public Library Cultural Pass",
-      "country": "Canada",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_f1e9c6de2ab1752b0df6",
-      "title": "Page change: Toronto Musical Instrument Lending",
-      "url": "https://tpl.ca/using-the-library/services/borrow-a-musical-instrument/",
-      "source": "Toronto Musical Instrument Lending",
-      "country": "Canada",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_197cdafe1bca580d4024",
-      "title": "Page change: Alberta Unclaimed Property",
-      "url": "https://www.alberta.ca/unclaimed-property",
-      "source": "Alberta Unclaimed Property",
-      "country": "Canada",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_4aea5346f93a4043ce03",
-      "title": "Page change: FTC Active Refund Programs",
-      "url": "https://www.ftc.gov/enforcement/refunds",
-      "source": "FTC Active Refund Programs",
-      "country": "United States",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_969b3f6b6408ca37fbdf",
-      "title": "Page change: NASA Orbital Clarity Challenge",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-techleap-prize-orbital-clarity-challenge/",
-      "source": "NASA Orbital Clarity Challenge",
-      "country": "United States",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
-    {
-      "id": "changed_3724227be37c56c64e22",
-      "title": "Page change: Trybers Product Tests",
-      "url": "https://www.trybers.com/",
-      "source": "Trybers Product Tests",
-      "country": "Netherlands",
-      "kind": "page_changed",
-      "found_at": "2026-12-05",
-      "summary": "Source page changed; no new reward or eligibility is established."
-    },
     {
       "id": "changed_6a448737878d3cb68d6f",
       "title": "Page change: NASA ORBIT Challenge 2027",
@@ -2740,11 +2650,101 @@
       "kind": "page_changed",
       "found_at": "2026-12-21",
       "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_951e5bbc6a8323db2510",
+      "title": "Page change: Toronto Public Library Cultural Pass",
+      "url": "https://tpl.ca/using-the-library/services/map/",
+      "source": "Toronto Public Library Cultural Pass",
+      "country": "Canada",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_82639c839a434c667653",
+      "title": "Page change: Toronto Musical Instrument Lending",
+      "url": "https://tpl.ca/using-the-library/services/borrow-a-musical-instrument/",
+      "source": "Toronto Musical Instrument Lending",
+      "country": "Canada",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_8d85bd7ff4c60b9a2a58",
+      "title": "Page change: Alberta Unclaimed Property",
+      "url": "https://www.alberta.ca/unclaimed-property",
+      "source": "Alberta Unclaimed Property",
+      "country": "Canada",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_5dbb208c03839f92c777",
+      "title": "Page change: FTC Active Refund Programs",
+      "url": "https://www.ftc.gov/enforcement/refunds",
+      "source": "FTC Active Refund Programs",
+      "country": "United States",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_e82a7d56978542d1a428",
+      "title": "Page change: NASA Orbital Clarity Challenge",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-techleap-prize-orbital-clarity-challenge/",
+      "source": "NASA Orbital Clarity Challenge",
+      "country": "United States",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_4a0dc77e9aeca0da65b0",
+      "title": "Page change: Trybers Product Tests",
+      "url": "https://www.trybers.com/",
+      "source": "Trybers Product Tests",
+      "country": "Netherlands",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_9272d1983fb0038c34f3",
+      "title": "Page change: NASA ORBIT Challenge 2027",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-orbit-challenge-2027/",
+      "source": "NASA ORBIT Challenge 2027",
+      "country": "United States",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_ce438d5cf1ca47eddae0",
+      "title": "Page change: InnoCentive Open Challenges",
+      "url": "https://www.innocentive.com/challenges/",
+      "source": "InnoCentive Open Challenges",
+      "country": "Worldwide",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
+    },
+    {
+      "id": "changed_1c0add0662e2ae96c669",
+      "title": "Page change: Microsoft Learn",
+      "url": "https://www.microsoft.com/en-ca/microsoft-learn",
+      "source": "Microsoft Learn",
+      "country": "Worldwide",
+      "kind": "page_changed",
+      "found_at": "2026-12-22",
+      "summary": "Source page changed; no new reward or eligibility is established."
     }
   ],
   "verification_rule": "Named opportunity, future deadline, benefit and official source required for specialized page extracts.",
-  "sources_failed": 21,
-  "sources_healthy": 49,
+  "sources_failed": 20,
+  "sources_healthy": 50,
   "candidates": [
     {
       "id": "research_bf93336ea59a9385387d",
@@ -2758,7 +2758,7 @@
       "summary": "Official current-project listing advertises $150 for a qualifying research project and shows a session/project date through 2026-12-31. Apply through the official page; eligibility and recruitment status require confirmation.",
       "award": "$150",
       "event_end": "2026-12-31",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
@@ -2775,24 +2775,7 @@
       "summary": "Official current-project listing advertises $150 for a qualifying research project and shows a session/project date through 2027-01-16. Apply through the official page; eligibility and recruitment status require confirmation.",
       "award": "$150",
       "event_end": "2027-01-16",
-      "found_at": "2026-12-21",
-      "review_required": true,
-      "verification_status": "unverified",
-      "priority": "consumer"
-    },
-    {
-      "id": "research_d4671faa27c421e13563",
-      "title": "Paid research: Travel Research",
-      "url": "https://www.takepartinresearch.com/jobs/travel-research/",
-      "provider": "Take Part Current Paid Research",
-      "source": "Take Part Current Paid Research",
-      "country": "United States",
-      "kind": "consumer_paid_study",
-      "opportunity_type": "paid_consumer_research",
-      "summary": "Official current-project listing advertises $100 for a qualifying research project and shows a session/project date through 2026-12-21. Apply through the official page; eligibility and recruitment status require confirmation.",
-      "award": "$100",
-      "event_end": "2026-12-21",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
@@ -2809,7 +2792,7 @@
       "summary": "Official current-project listing advertises $75 for a qualifying research project and shows a session/project date through 2027-01-31. Apply through the official page; eligibility and recruitment status require confirmation.",
       "award": "$75",
       "event_end": "2027-01-31",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
@@ -2824,7 +2807,7 @@
       "kind": "consumer_product_trial",
       "opportunity_type": "consumer_product_testing",
       "summary": "Listed in the official Active campaigns section. Free registration; selection is required. Participants may need to return the product or purchase it at a discount. Verify campaign terms, region and availability.",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
@@ -2839,7 +2822,7 @@
       "kind": "consumer_product_trial",
       "opportunity_type": "consumer_product_testing",
       "summary": "Listed in the official Active campaigns section. Free registration; selection is required. Participants may need to return the product or purchase it at a discount. Verify campaign terms, region and availability.",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
@@ -2854,7 +2837,7 @@
       "kind": "consumer_product_trial",
       "opportunity_type": "consumer_product_testing",
       "summary": "Listed in the official Active campaigns section. Free registration; selection is required. Participants may need to return the product or purchase it at a discount. Verify campaign terms, region and availability.",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
@@ -2869,28 +2852,10 @@
       "kind": "consumer_product_trial",
       "opportunity_type": "consumer_product_testing",
       "summary": "Listed in the official Active campaigns section. Free registration; selection is required. Participants may need to return the product or purchase it at a discount. Verify campaign terms, region and availability.",
-      "found_at": "2026-12-21",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "consumer"
-    },
-    {
-      "id": "challenge_d5cc96e03b2f766a7e27",
-      "title": "Underwater Technologies for Surveillance, Threat Detection, Classification and Tracking",
-      "url": "https://www.innocentive.com/challenges/underwater-technologies-for-surveillance-threat-detection-classification-and-tracking/",
-      "provider": "InnoCentive Open Challenges",
-      "source": "InnoCentive Open Challenges",
-      "country": "Worldwide",
-      "kind": "named_active_challenge",
-      "opportunity_type": "innovation_prize_challenge",
-      "summary": "Official directory lists closing date 2026-12-21 and award: Collaboration with EDGE Group. Eligibility and availability need manual confirmation at the source.",
-      "deadline": "2026-12-21",
-      "award": "Collaboration with EDGE Group",
-      "published_at": "",
-      "found_at": "2026-12-20",
-      "review_required": true,
-      "verification_status": "unverified",
-      "priority": "specialist"
     },
     {
       "id": "challenge_38df4419a517ce723923",
@@ -2905,7 +2870,7 @@
       "deadline": "2027-01-14",
       "award": "€10,000",
       "published_at": "",
-      "found_at": "2026-12-20",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "specialist"
@@ -2923,7 +2888,7 @@
       "deadline": "2027-01-04",
       "award": "$10,000",
       "published_at": "",
-      "found_at": "2026-12-20",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "specialist"
@@ -2941,7 +2906,7 @@
       "deadline": "2027-01-18",
       "award": "$20,000",
       "published_at": "",
-      "found_at": "2026-12-20",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "specialist"
@@ -2959,7 +2924,7 @@
       "deadline": "2027-01-18",
       "award": "$20,000",
       "published_at": "",
-      "found_at": "2026-12-20",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "specialist"
@@ -2977,7 +2942,7 @@
       "deadline": "2027-02-28",
       "award": "€10,000",
       "published_at": "",
-      "found_at": "2026-12-20",
+      "found_at": "2026-12-22",
       "review_required": true,
       "verification_status": "unverified",
       "priority": "specialist"
